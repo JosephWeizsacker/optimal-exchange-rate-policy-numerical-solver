@@ -1,0 +1,138 @@
+"""Manual test checklist for Dash app Phase 2 (to be run by user)."""
+
+print("""
+=" * 70)
+DASH APP PHASE 2 - MANUAL TEST CHECKLIST
+=" * 70)
+
+PREREQUISITES:
+1. cd tools/v_explorer_dash
+2. Ensure symlink exists: ln -sf ../../out/production_vfi_howard_strict/20260212T063505 run
+3. Start server: python app.py
+4. Open browser: http://127.0.0.1:8050
+
+=" * 70)
+TEST SUITE
+=" * 70)
+
+1. INITIAL LOAD & ERROR HANDLING
+   [ ] App boots without Dash callback errors in console
+   [ ] Default run directory "./run" loads successfully
+   [ ] Value tab shows a plot (not empty)
+   [ ] No Python stack traces visible in UI
+   
+   Error handling:
+   [ ] Change run-dir to "fake_dir_123" → See friendly error message
+   [ ] Error message doesn't show full stack trace
+   [ ] Change back to "./run" → Plot reloads
+
+2. TAB NAVIGATION
+   [ ] Click "Policies" tab → Shows placeholder message (no callback errors)
+   [ ] Click "Value" tab → Returns to value plot
+   [ ] Switch tabs multiple times → No console errors
+   
+3. X-AXIS SELECTOR
+   [ ] Change x-axis to each option: b, d, lam, ze, n, q
+   [ ] Each selection updates the plot correctly
+   [ ] X-axis label changes on plot
+   [ ] Dropdown controls update (selected x-axis control disappears)
+   
+4. DIMENSION CONTROLS
+   [ ] Each dropdown shows formatted values like "0.1500 (i=5)"
+   [ ] Select different indices → Plot updates immediately
+   [ ] State summary panel shows current selections
+   [ ] Values in summary match dropdown selections
+   
+5. FIX SHOCKS TOGGLE
+   [ ] Check "Fix shocks at median (n,q)" checkbox
+   [ ] n and q dropdowns become disabled (grayed out)
+   [ ] n and q locked to median index
+   [ ] Uncheck toggle → n and q dropdowns re-enable
+   
+6. RESET BUTTON
+   [ ] Click "Reset to Midpoints"
+   [ ] All dropdowns jump to midpoint indices
+   [ ] Plot updates to show midpoint slice
+   [ ] State summary reflects new midpoints
+   
+7. PERFORMANCE
+   [ ] Initial load completes in < 3 seconds
+   [ ] Changing dropdowns updates plot immediately (< 0.5s)
+   [ ] No lag when switching between axes
+   [ ] No repeated disk I/O (check terminal output)
+   
+8. VISUAL DESIGN (Phase 2 Requirements)
+   [ ] Layout: Two columns (control panel left, plot right)
+   [ ] Control panel styled as card (border, shadow, padding)
+   [ ] Container centered with reasonable max-width (not full screen)
+   [ ] Typography is clean and readable
+   [ ] Spacing between elements is consistent
+   [ ] Tabs styled (not default browser tabs)
+   [ ] Loading spinners appear during data load
+   [ ] Plot is tall enough (~600px, not tiny)
+   [ ] Plot has clean styling (not cluttered)
+   
+9. CSS VALIDATION
+   [ ] Open dev tools → Check assets/style.css loads
+   [ ] No CSS 404 errors
+   [ ] Custom fonts load (IBM Plex Sans or similar)
+   [ ] Colors match design (check .card, .btn-primary)
+   
+10. BROWSER COMPATIBILITY (if time permits)
+    [ ] Works in Chrome
+    [ ] Works in Safari
+    [ ] Works in Firefox
+
+=" * 70)
+PHASE 2 UX REQUIREMENTS CHECKLIST
+=" * 70)
+
+Layout:
+[ ] Centered content container with max width (~1050-1200px)
+[ ] Two-column layout (controls left, plot right)
+[ ] Tabs for Value/Policies
+
+Controls:
+[ ] Run directory input (default ./run)
+[ ] X-axis selector with all 6 axes
+[ ] Compact dropdowns (not bulky sliders)
+[ ] "Fix shocks at median" toggle
+[ ] "Reset to midpoints" button
+[ ] State summary display
+
+Visual:
+[ ] Clean typography + spacing
+[ ] Control panel is polished dashboard card
+[ ] Plot looks academic (good height, clear labels)
+[ ] No debug panels
+[ ] Friendly error display
+[ ] No stack traces in UI
+
+Performance:
+[ ] Arrays loaded once at startup
+[ ] Slice views only
+[ ] No repeated disk reads
+[ ] Loading spinners present
+
+=" * 70)
+EXPECTED RESULTS
+=" * 70)
+
+✓ All 10 test categories pass
+✓ No callback errors in browser console
+✓ No Python exceptions in terminal
+✓ UI looks professional (not prototype-ish)
+✓ App feels responsive and intuitive
+✓ Professor could use without instructions
+
+=" * 70)
+IF ANY TESTS FAIL
+=" * 70)
+
+1. Note which test failed
+2. Copy error message from browser console or terminal
+3. Take screenshot if UI issue
+4. Report back with details
+
+=" * 70)
+""")

@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-02-12T06:21:45.851929",
+  "grid_sizes": {
+    "b": 11,
+    "d": 11,
+    "lam": 11,
+    "ze": 7,
+    "n": 7,
+    "q": 7,
+    "sig2": 7
+  },
+  "parameters": {
+    "beta": 0.99,
+    "gamma": 0.3,
+    "omega": 100.0,
+    "kappa": 0.001,
+    "sigma_n": 0.05,
+    "sigma_q": 0.05,
+    "rho_n": 0.9,
+    "rho_q": 0.9
+  },
+  "howard": {
+    "steps": 10,
+    "dynamic": true
+  },
+  "runtime_seconds": 5753.867802083027,
+  "iterations": 35,
+  "final_diff": 4.029272079680846e-06,
+  "converged": false
+}

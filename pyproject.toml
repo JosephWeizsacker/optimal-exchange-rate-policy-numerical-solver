@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exchange-rate-policy-vfi"
+version = "0.1.0"
+description = "Saddle-point VFI solver for optimal exchange rate policy (Itskhoki & Mukhin)"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24.0",
+    "numba>=0.57.0",
+    "pandas>=2.0.0",
+    "matplotlib>=3.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+    "black>=23.0.0",
+    "flake8>=6.0.0",
+    "mypy>=1.0.0",
+    "scipy>=1.10.0",
+    "jupyter>=1.0.0",
+    "ipython>=8.0.0",
+]
+
+[tool.black]
+line-length = 100
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false

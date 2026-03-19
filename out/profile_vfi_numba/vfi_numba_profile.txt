@@ -1,0 +1,64 @@
+         1382444 function calls in 2.294 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.003    0.003    2.294    2.294 profile_vfi_numba.py:182(run_numba)
+        1    0.095    0.095    2.290    2.290 vfin.py:19(vfi_n)
+    69120    0.393    0.000    2.195    0.000 saddlenumban.py:167(solve_saddle_single_state_numba)
+    69120    1.548    0.000    1.548    0.000 saddlenumban.py:66(_solve_numba)
+   276480    0.066    0.000    0.094    0.000 saddlenumban.py:40(_as_1d)
+    69120    0.073    0.000    0.073    0.000 <string>:2(__init__)
+   414722    0.037    0.000    0.037    0.000 {built-in method numpy.asarray}
+    69120    0.033    0.000    0.033    0.000 saddlenumban.py:49(_validate_v_shape)
+    69120    0.018    0.000    0.018    0.000 shocksn.py:27(shock_to_joint)
+   276480    0.014    0.000    0.014    0.000 {method 'get' of 'dict' objects}
+    69120    0.013    0.000    0.013    0.000 {method 'reshape' of 'numpy.ndarray' objects}
+        3    0.000    0.000    0.000    0.000 fromnumeric.py:3052(max)
+        3    0.000    0.000    0.000    0.000 fromnumeric.py:69(_wrapreduction)
+        1    0.000    0.000    0.000    0.000 {method 'copy' of 'numpy.ndarray' objects}
+        3    0.000    0.000    0.000    0.000 numeric.py:98(zeros_like)
+        3    0.000    0.000    0.000    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        1    0.000    0.000    0.000    0.000 validaten.py:11(validate_shapes)
+        3    0.000    0.000    0.000    0.000 fromnumeric.py:70(<dictcomp>)
+        3    0.000    0.000    0.000    0.000 {built-in method numpy.zeros}
+        3    0.000    0.000    0.000    0.000 {method 'items' of 'dict' objects}
+        3    0.000    0.000    0.000    0.000 numeric.py:92(_zeros_like_dispatcher)
+        3    0.000    0.000    0.000    0.000 {method 'append' of 'list' objects}
+        3    0.000    0.000    0.000    0.000 multiarray.py:1106(copyto)
+        3    0.000    0.000    0.000    0.000 fromnumeric.py:3047(_max_dispatcher)
+        1    0.000    0.000    0.000    0.000 {method 'lower' of 'str' objects}
+        3    0.000    0.000    0.000    0.000 multiarray.py:115(empty_like)
+
+
+   Ordered by: cumulative time
+   List reduced from 27 to 20 due to restriction <20>
+
+Function                                              was called by...
+                                                          ncalls  tottime  cumtime
+profile_vfi_numba.py:182(run_numba)                   <- 
+vfin.py:19(vfi_n)                                     <-       1    0.095    2.290  profile_vfi_numba.py:182(run_numba)
+saddlenumban.py:167(solve_saddle_single_state_numba)  <-   69120    0.393    2.195  vfin.py:19(vfi_n)
+saddlenumban.py:66(_solve_numba)                      <-   69120    1.548    1.548  saddlenumban.py:167(solve_saddle_single_state_numba)
+saddlenumban.py:40(_as_1d)                            <-  276480    0.066    0.094  saddlenumban.py:167(solve_saddle_single_state_numba)
+<string>:2(__init__)                                  <-   69120    0.073    0.073  saddlenumban.py:167(solve_saddle_single_state_numba)
+{built-in method numpy.asarray}                       <-  276480    0.028    0.028  saddlenumban.py:40(_as_1d)
+                                                          138240    0.009    0.009  saddlenumban.py:167(solve_saddle_single_state_numba)
+                                                               1    0.000    0.000  validaten.py:11(validate_shapes)
+                                                               1    0.000    0.000  vfin.py:19(vfi_n)
+saddlenumban.py:49(_validate_v_shape)                 <-   69120    0.033    0.033  saddlenumban.py:167(solve_saddle_single_state_numba)
+shocksn.py:27(shock_to_joint)                         <-   69120    0.018    0.018  saddlenumban.py:167(solve_saddle_single_state_numba)
+{method 'get' of 'dict' objects}                      <-  276480    0.014    0.014  saddlenumban.py:167(solve_saddle_single_state_numba)
+{method 'reshape' of 'numpy.ndarray' objects}         <-   69120    0.013    0.013  saddlenumban.py:167(solve_saddle_single_state_numba)
+fromnumeric.py:3052(max)                              <-       3    0.000    0.000  vfin.py:19(vfi_n)
+fromnumeric.py:69(_wrapreduction)                     <-       3    0.000    0.000  fromnumeric.py:3052(max)
+{method 'copy' of 'numpy.ndarray' objects}            <-       1    0.000    0.000  vfin.py:19(vfi_n)
+numeric.py:98(zeros_like)                             <-       3    0.000    0.000  vfin.py:19(vfi_n)
+{method 'reduce' of 'numpy.ufunc' objects}            <-       3    0.000    0.000  fromnumeric.py:69(_wrapreduction)
+{method 'disable' of '_lsprof.Profiler' objects}      <- 
+validaten.py:11(validate_shapes)                      <-       1    0.000    0.000  vfin.py:19(vfi_n)
+fromnumeric.py:70(<dictcomp>)                         <-       3    0.000    0.000  fromnumeric.py:69(_wrapreduction)
+{built-in method numpy.zeros}                         <-       3    0.000    0.000  numeric.py:98(zeros_like)
+
+

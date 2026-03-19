@@ -1,0 +1,78 @@
+         52185644 function calls in 56.558 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000   56.558   56.558 profile_vfi_numba.py:169(run_numpy)
+        1    0.176    0.176   56.558   56.558 vfin.py:19(vfi_n)
+    69120   24.790    0.000   56.382    0.001 saddlenumpyn.py:60(solve_saddle_single_state_numpy)
+  2211840   14.128    0.000   21.853    0.000 expectationsn.py:51(ev_zeprimetable_weights)
+  4423683    3.013    0.000    9.801    0.000 fromnumeric.py:69(_wrapreduction)
+  2211840    1.321    0.000    7.032    0.000 fromnumeric.py:2338(sum)
+  2211843    1.003    0.000    5.275    0.000 fromnumeric.py:3052(max)
+  4423683    5.063    0.000    5.063    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+  2211840    0.986    0.000    2.730    0.000 fromnumeric.py:1250(argmax)
+  2211840    0.710    0.000    1.743    0.000 fromnumeric.py:51(_wrapfunc)
+  4423683    1.490    0.000    1.490    0.000 fromnumeric.py:70(<dictcomp>)
+  2211840    0.908    0.000    0.908    0.000 precomputeinterpn.py:43(lookup)
+  2211840    0.857    0.000    0.857    0.000 {method 'argmax' of 'numpy.ndarray' objects}
+  4838402    0.569    0.000    0.569    0.000 {built-in method numpy.asarray}
+  4423683    0.235    0.000    0.235    0.000 {method 'items' of 'dict' objects}
+  2211840    0.183    0.000    0.183    0.000 {built-in method builtins.isinstance}
+  2211840    0.180    0.000    0.180    0.000 fromnumeric.py:2333(_sum_dispatcher)
+  2211840    0.177    0.000    0.177    0.000 {built-in method builtins.getattr}
+  2211843    0.176    0.000    0.176    0.000 fromnumeric.py:3047(_max_dispatcher)
+  2211840    0.166    0.000    0.166    0.000 fromnumeric.py:1246(_argmax_dispatcher)
+  2211840    0.166    0.000    0.166    0.000 multiarray.py:1061(unravel_index)
+   276480    0.078    0.000    0.122    0.000 saddlenumpyn.py:36(_as_1d)
+    69120    0.083    0.000    0.083    0.000 <string>:2(__init__)
+    69120    0.042    0.000    0.042    0.000 saddlenumpyn.py:45(_validate_v_shape)
+    69120    0.023    0.000    0.023    0.000 shocksn.py:27(shock_to_joint)
+   276480    0.017    0.000    0.017    0.000 {method 'get' of 'dict' objects}
+    69120    0.017    0.000    0.017    0.000 {method 'reshape' of 'numpy.ndarray' objects}
+        3    0.000    0.000    0.000    0.000 numeric.py:98(zeros_like)
+        1    0.000    0.000    0.000    0.000 {method 'copy' of 'numpy.ndarray' objects}
+        1    0.000    0.000    0.000    0.000 validaten.py:11(validate_shapes)
+        3    0.000    0.000    0.000    0.000 {built-in method numpy.zeros}
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        3    0.000    0.000    0.000    0.000 multiarray.py:1106(copyto)
+        3    0.000    0.000    0.000    0.000 numeric.py:92(_zeros_like_dispatcher)
+        3    0.000    0.000    0.000    0.000 {method 'append' of 'list' objects}
+        1    0.000    0.000    0.000    0.000 {method 'lower' of 'str' objects}
+        3    0.000    0.000    0.000    0.000 multiarray.py:115(empty_like)
+
+
+   Ordered by: cumulative time
+   List reduced from 37 to 20 due to restriction <20>
+
+Function                                             was called by...
+                                                         ncalls  tottime  cumtime
+profile_vfi_numba.py:169(run_numpy)                  <- 
+vfin.py:19(vfi_n)                                    <-       1    0.176   56.558  profile_vfi_numba.py:169(run_numpy)
+saddlenumpyn.py:60(solve_saddle_single_state_numpy)  <-   69120   24.790   56.382  vfin.py:19(vfi_n)
+expectationsn.py:51(ev_zeprimetable_weights)         <- 2211840   14.128   21.853  saddlenumpyn.py:60(solve_saddle_single_state_numpy)
+fromnumeric.py:69(_wrapreduction)                    <- 2211840    1.510    5.528  fromnumeric.py:2338(sum)
+                                                        2211843    1.502    4.272  fromnumeric.py:3052(max)
+fromnumeric.py:2338(sum)                             <- 2211840    1.321    7.032  expectationsn.py:51(ev_zeprimetable_weights)
+fromnumeric.py:3052(max)                             <- 2211840    1.003    5.275  saddlenumpyn.py:60(solve_saddle_single_state_numpy)
+                                                              3    0.000    0.000  vfin.py:19(vfi_n)
+{method 'reduce' of 'numpy.ufunc' objects}           <- 4423683    5.063    5.063  fromnumeric.py:69(_wrapreduction)
+fromnumeric.py:1250(argmax)                          <- 2211840    0.986    2.730  saddlenumpyn.py:60(solve_saddle_single_state_numpy)
+fromnumeric.py:51(_wrapfunc)                         <- 2211840    0.710    1.743  fromnumeric.py:1250(argmax)
+fromnumeric.py:70(<dictcomp>)                        <- 4423683    1.490    1.490  fromnumeric.py:69(_wrapreduction)
+precomputeinterpn.py:43(lookup)                      <- 2211840    0.908    0.908  saddlenumpyn.py:60(solve_saddle_single_state_numpy)
+{method 'argmax' of 'numpy.ndarray' objects}         <- 2211840    0.857    0.857  fromnumeric.py:51(_wrapfunc)
+{built-in method numpy.asarray}                      <- 4423680    0.512    0.512  expectationsn.py:51(ev_zeprimetable_weights)
+                                                         276480    0.044    0.044  saddlenumpyn.py:36(_as_1d)
+                                                         138240    0.013    0.013  saddlenumpyn.py:60(solve_saddle_single_state_numpy)
+                                                              1    0.000    0.000  validaten.py:11(validate_shapes)
+                                                              1    0.000    0.000  vfin.py:19(vfi_n)
+{method 'items' of 'dict' objects}                   <- 4423683    0.235    0.235  fromnumeric.py:69(_wrapreduction)
+{built-in method builtins.isinstance}                <- 2211840    0.183    0.183  fromnumeric.py:2338(sum)
+fromnumeric.py:2333(_sum_dispatcher)                 <- 2211840    0.180    0.180  expectationsn.py:51(ev_zeprimetable_weights)
+{built-in method builtins.getattr}                   <- 2211840    0.177    0.177  fromnumeric.py:51(_wrapfunc)
+fromnumeric.py:3047(_max_dispatcher)                 <- 2211840    0.176    0.176  saddlenumpyn.py:60(solve_saddle_single_state_numpy)
+                                                              3    0.000    0.000  vfin.py:19(vfi_n)
+fromnumeric.py:1246(_argmax_dispatcher)              <- 2211840    0.166    0.166  saddlenumpyn.py:60(solve_saddle_single_state_numpy)
+
+

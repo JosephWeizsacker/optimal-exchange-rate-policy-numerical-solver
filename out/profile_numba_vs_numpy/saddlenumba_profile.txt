@@ -1,0 +1,49 @@
+         30012 function calls in 0.017 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.017    0.017 profile_numba_vs_numpy.py:147(run_numba)
+        1    0.002    0.002    0.017    0.017 profile_numba_vs_numpy.py:42(_run_solver)
+     1500    0.006    0.000    0.015    0.000 saddlenumban.py:165(solve_saddle_single_state_numba)
+     1500    0.005    0.000    0.005    0.000 saddlenumban.py:64(_solve_numba)
+     6000    0.001    0.000    0.002    0.000 saddlenumban.py:38(_as_1d)
+     1500    0.001    0.000    0.001    0.000 <string>:2(__init__)
+     9000    0.001    0.000    0.001    0.000 {built-in method numpy.asarray}
+     1500    0.001    0.000    0.001    0.000 saddlenumban.py:47(_validate_v_shape)
+     1500    0.000    0.000    0.000    0.000 shocksn.py:27(shock_to_joint)
+     6000    0.000    0.000    0.000    0.000 {method 'get' of 'dict' objects}
+     1500    0.000    0.000    0.000    0.000 {method 'reshape' of 'numpy.ndarray' objects}
+        1    0.000    0.000    0.000    0.000 numeric.py:98(zeros_like)
+        5    0.000    0.000    0.000    0.000 {built-in method numpy.zeros}
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        1    0.000    0.000    0.000    0.000 multiarray.py:1106(copyto)
+        1    0.000    0.000    0.000    0.000 numeric.py:92(_zeros_like_dispatcher)
+        1    0.000    0.000    0.000    0.000 multiarray.py:115(empty_like)
+
+
+   Ordered by: cumulative time
+
+Function                                              was called by...
+                                                          ncalls  tottime  cumtime
+profile_numba_vs_numpy.py:147(run_numba)              <- 
+profile_numba_vs_numpy.py:42(_run_solver)             <-       1    0.002    0.017  profile_numba_vs_numpy.py:147(run_numba)
+saddlenumban.py:165(solve_saddle_single_state_numba)  <-    1500    0.006    0.015  profile_numba_vs_numpy.py:42(_run_solver)
+saddlenumban.py:64(_solve_numba)                      <-    1500    0.005    0.005  saddlenumban.py:165(solve_saddle_single_state_numba)
+saddlenumban.py:38(_as_1d)                            <-    6000    0.001    0.002  saddlenumban.py:165(solve_saddle_single_state_numba)
+<string>:2(__init__)                                  <-    1500    0.001    0.001  saddlenumban.py:165(solve_saddle_single_state_numba)
+{built-in method numpy.asarray}                       <-    6000    0.000    0.000  saddlenumban.py:38(_as_1d)
+                                                            3000    0.000    0.000  saddlenumban.py:165(solve_saddle_single_state_numba)
+saddlenumban.py:47(_validate_v_shape)                 <-    1500    0.001    0.001  saddlenumban.py:165(solve_saddle_single_state_numba)
+shocksn.py:27(shock_to_joint)                         <-    1500    0.000    0.000  saddlenumban.py:165(solve_saddle_single_state_numba)
+{method 'get' of 'dict' objects}                      <-    6000    0.000    0.000  saddlenumban.py:165(solve_saddle_single_state_numba)
+{method 'reshape' of 'numpy.ndarray' objects}         <-    1500    0.000    0.000  saddlenumban.py:165(solve_saddle_single_state_numba)
+numeric.py:98(zeros_like)                             <-       1    0.000    0.000  profile_numba_vs_numpy.py:42(_run_solver)
+{built-in method numpy.zeros}                         <-       1    0.000    0.000  numeric.py:98(zeros_like)
+                                                               4    0.000    0.000  profile_numba_vs_numpy.py:42(_run_solver)
+{method 'disable' of '_lsprof.Profiler' objects}      <- 
+multiarray.py:1106(copyto)                            <-       1    0.000    0.000  numeric.py:98(zeros_like)
+numeric.py:92(_zeros_like_dispatcher)                 <-       1    0.000    0.000  profile_numba_vs_numpy.py:42(_run_solver)
+multiarray.py:115(empty_like)                         <-       1    0.000    0.000  numeric.py:98(zeros_like)
+
+

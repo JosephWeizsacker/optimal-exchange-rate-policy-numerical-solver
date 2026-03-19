@@ -1,0 +1,60 @@
+         20322012 function calls in 6.060 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    6.060    6.060 profile_ref_solvers.py:150(run_pre)
+        1    0.003    0.003    6.060    6.060 profile_ref_solvers.py:44(_run_solver)
+     1500    0.605    0.000    6.057    0.004 saddlerefwithmoreprecompute.py:59(solve_saddle_single_state_ref_precompute)
+   562500    0.892    0.000    3.354    0.000 primitivesn.py:40(current_payoff)
+  6187500    1.751    0.000    3.004    0.000 primitivesn.py:12(_f)
+   562500    1.323    0.000    1.323    0.000 expectations.py:309(EV_zeprime_preinterp)
+   562500    0.214    0.000    0.757    0.000 primitivesn.py:27(outside_term)
+  6196500    0.654    0.000    0.654    0.000 {built-in method numpy.asarray}
+  6187500    0.600    0.000    0.600    0.000 {method 'reshape' of 'numpy.ndarray' objects}
+    22500    0.009    0.000    0.009    0.000 precomputeinterpn.py:43(lookup)
+    22500    0.004    0.000    0.004    0.000 primitivesn.py:18(ze_law_of_motion)
+     6000    0.002    0.000    0.002    0.000 saddlerefwithmoreprecompute.py:35(_as_1d)
+     1500    0.002    0.000    0.002    0.000 <string>:2(__init__)
+     1500    0.001    0.000    0.001    0.000 saddlerefwithmoreprecompute.py:44(_validate_v_shape)
+     1500    0.000    0.000    0.000    0.000 shocksn.py:27(shock_to_joint)
+     6000    0.000    0.000    0.000    0.000 {method 'get' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 numeric.py:97(zeros_like)
+        5    0.000    0.000    0.000    0.000 {built-in method numpy.zeros}
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        1    0.000    0.000    0.000    0.000 multiarray.py:1085(copyto)
+        1    0.000    0.000    0.000    0.000 numeric.py:91(_zeros_like_dispatcher)
+        1    0.000    0.000    0.000    0.000 multiarray.py:115(empty_like)
+
+
+   Ordered by: cumulative time
+   List reduced from 22 to 20 due to restriction <20>
+
+Function                                                                     was called by...
+                                                                                 ncalls  tottime  cumtime
+profile_ref_solvers.py:150(run_pre)                                          <- 
+profile_ref_solvers.py:44(_run_solver)                                       <-       1    0.003    6.060  profile_ref_solvers.py:150(run_pre)
+saddlerefwithmoreprecompute.py:59(solve_saddle_single_state_ref_precompute)  <-    1500    0.605    6.057  profile_ref_solvers.py:44(_run_solver)
+primitivesn.py:40(current_payoff)                                            <-  562500    0.892    3.354  saddlerefwithmoreprecompute.py:59(solve_saddle_single_state_ref_precompute)
+primitivesn.py:12(_f)                                                        <- 1125000    0.316    0.543  primitivesn.py:27(outside_term)
+                                                                                5062500    1.435    2.461  primitivesn.py:40(current_payoff)
+expectations.py:309(EV_zeprime_preinterp)                                    <-  562500    1.323    1.323  saddlerefwithmoreprecompute.py:59(solve_saddle_single_state_ref_precompute)
+primitivesn.py:27(outside_term)                                              <-  562500    0.214    0.757  saddlerefwithmoreprecompute.py:59(solve_saddle_single_state_ref_precompute)
+{built-in method numpy.asarray}                                              <- 6187500    0.653    0.653  primitivesn.py:12(_f)
+                                                                                   6000    0.001    0.001  saddlerefwithmoreprecompute.py:35(_as_1d)
+                                                                                   3000    0.000    0.000  saddlerefwithmoreprecompute.py:59(solve_saddle_single_state_ref_precompute)
+{method 'reshape' of 'numpy.ndarray' objects}                                <- 6187500    0.600    0.600  primitivesn.py:12(_f)
+precomputeinterpn.py:43(lookup)                                              <-   22500    0.009    0.009  saddlerefwithmoreprecompute.py:59(solve_saddle_single_state_ref_precompute)
+primitivesn.py:18(ze_law_of_motion)                                          <-   22500    0.004    0.004  saddlerefwithmoreprecompute.py:59(solve_saddle_single_state_ref_precompute)
+saddlerefwithmoreprecompute.py:35(_as_1d)                                    <-    6000    0.002    0.002  saddlerefwithmoreprecompute.py:59(solve_saddle_single_state_ref_precompute)
+<string>:2(__init__)                                                         <-    1500    0.002    0.002  saddlerefwithmoreprecompute.py:59(solve_saddle_single_state_ref_precompute)
+saddlerefwithmoreprecompute.py:44(_validate_v_shape)                         <-    1500    0.001    0.001  saddlerefwithmoreprecompute.py:59(solve_saddle_single_state_ref_precompute)
+shocksn.py:27(shock_to_joint)                                                <-    1500    0.000    0.000  saddlerefwithmoreprecompute.py:59(solve_saddle_single_state_ref_precompute)
+{method 'get' of 'dict' objects}                                             <-    6000    0.000    0.000  saddlerefwithmoreprecompute.py:59(solve_saddle_single_state_ref_precompute)
+numeric.py:97(zeros_like)                                                    <-       1    0.000    0.000  profile_ref_solvers.py:44(_run_solver)
+{built-in method numpy.zeros}                                                <-       1    0.000    0.000  numeric.py:97(zeros_like)
+                                                                                      4    0.000    0.000  profile_ref_solvers.py:44(_run_solver)
+{method 'disable' of '_lsprof.Profiler' objects}                             <- 
+multiarray.py:1085(copyto)                                                   <-       1    0.000    0.000  numeric.py:97(zeros_like)
+
+

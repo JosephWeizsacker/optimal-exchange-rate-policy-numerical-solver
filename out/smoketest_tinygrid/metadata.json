@@ -1,0 +1,24 @@
+{
+  "grid_sizes": {
+    "Nb": 5,
+    "Nd": 5,
+    "Nlam": 5,
+    "Nn": 2,
+    "Nq": 2,
+    "Nze": 5
+  },
+  "params": {
+    "beta": 0.99,
+    "gamma": 0.3,
+    "kappa": 0.001,
+    "omega": 100.0,
+    "rho_n": 0.0,
+    "rho_q": 0.0,
+    "sig2_max": 0.005,
+    "sig2_min": 0.0,
+    "sig2_size": 7,
+    "sigma_n": 0.05,
+    "sigma_q": 0.05
+  },
+  "timestamp": "2026-02-11T17:52:07.556432+00:00"
+}

@@ -1,0 +1,76 @@
+{
+  "timestamp": "2026-02-12T09:58:33.691405",
+  "variant": "strict_schedule",
+  "grid_sizes": {
+    "b": 11,
+    "d": 11,
+    "lam": 11,
+    "ze": 7,
+    "n": 7,
+    "q": 7,
+    "sig2": 7
+  },
+  "parameters": {
+    "beta": 0.99,
+    "gamma": 0.3,
+    "omega": 100.0,
+    "kappa": 0.001,
+    "sigma_n": 0.05,
+    "sigma_q": 0.05,
+    "rho_n": 0.9,
+    "rho_q": 0.9
+  },
+  "howard": {
+    "steps": 10,
+    "dynamic": true,
+    "schedule_note": "Strict: diff > 5e-3 \u2192 0, diff > 5e-5 \u2192 5, else \u2192 15 steps"
+  },
+  "runtime_seconds": 12208.602305082983,
+  "iterations": 74,
+  "final_diff": 9.373347354679762e-07,
+  "converged": true,
+  "grids": {
+    "axis_order": [
+      "b",
+      "d",
+      "lam",
+      "ze",
+      "n",
+      "q"
+    ],
+    "lengths": {
+      "b": 11,
+      "d": 11,
+      "lam": 11,
+      "ze": 7,
+      "n": 7,
+      "q": 7
+    },
+    "ranges": {
+      "b": [
+        -1.0,
+        1.0
+      ],
+      "d": [
+        0.0,
+        0.3
+      ],
+      "lam": [
+        -0.75,
+        0.75
+      ],
+      "ze": [
+        -0.2,
+        0.2
+      ],
+      "n": [
+        -0.1,
+        0.1
+      ],
+      "q": [
+        -0.1,
+        0.1
+      ]
+    }
+  }
+}

@@ -1,0 +1,90 @@
+         23425441 function calls in 56.796 seconds
+
+   Ordered by: cumulative time
+   List reduced from 81 to 50 due to restriction <50>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000   56.796   56.796 run_tiny_grid_smoketest.py:81(_run_vfi)
+        1    0.077    0.077   56.796   56.796 vfi.py:19(vfi)
+    25000   19.040    0.001   56.717    0.002 saddle_solver.py:368(solve_saddle_single_state_fast)
+ 21875000   36.810    0.000   36.810    0.000 expectations.py:309(EV_zeprime_preinterp)
+   875000    0.504    0.000    0.815    0.000 interp_precompute.py:20(ze_interp_weights)
+   125000    0.055    0.000    0.297    0.000 fromnumeric.py:1332(searchsorted)
+   125000    0.062    0.000    0.242    0.000 fromnumeric.py:53(_wrapfunc)
+   125000    0.165    0.000    0.165    0.000 {method 'searchsorted' of 'numpy.ndarray' objects}
+    25000    0.051    0.000    0.051    0.000 <string>:2(__init__)
+   125003    0.015    0.000    0.015    0.000 {built-in method builtins.getattr}
+   125000    0.014    0.000    0.014    0.000 fromnumeric.py:1328(_searchsorted_dispatcher)
+       10    0.000    0.000    0.001    0.000 fromnumeric.py:2692(max)
+       28    0.000    0.000    0.001    0.000 fromnumeric.py:71(_wrapreduction)
+       36    0.001    0.000    0.001    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+       11    0.000    0.000    0.000    0.000 {built-in method builtins.print}
+       10    0.000    0.000    0.000    0.000 numeric.py:67(zeros_like)
+        1    0.000    0.000    0.000    0.000 saddle_solver.py:304(build_precomputed)
+        3    0.000    0.000    0.000    0.000 saddle_solver.py:47(_assert_control_grid_matches_state)
+        3    0.000    0.000    0.000    0.000 numeric.py:2170(allclose)
+        3    0.000    0.000    0.000    0.000 numeric.py:2249(isclose)
+        1    0.000    0.000    0.000    0.000 expectations.py:67(validate_expectations_inputs)
+        3    0.000    0.000    0.000    0.000 numeric.py:2330(within_tol)
+        4    0.000    0.000    0.000    0.000 expectations.py:57(_row_checks)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        9    0.000    0.000    0.000    0.000 fromnumeric.py:2322(any)
+       10    0.000    0.000    0.000    0.000 {built-in method numpy.zeros}
+        1    0.000    0.000    0.000    0.000 saddle_solver.py:43(default_sig2_grid)
+       28    0.000    0.000    0.000    0.000 fromnumeric.py:72(<dictcomp>)
+        9    0.000    0.000    0.000    0.000 fromnumeric.py:2421(all)
+        1    0.000    0.000    0.000    0.000 function_base.py:24(linspace)
+       10    0.000    0.000    0.000    0.000 numeric.py:63(_zeros_like_dispatcher)
+        6    0.000    0.000    0.000    0.000 _ufunc_config.py:33(seterr)
+       10    0.000    0.000    0.000    0.000 multiarray.py:85(empty_like)
+        3    0.000    0.000    0.000    0.000 _ufunc_config.py:430(__enter__)
+        4    0.000    0.000    0.000    0.000 {method 'all' of 'numpy.ndarray' objects}
+        4    0.000    0.000    0.000    0.000 _methods.py:61(_all)
+        3    0.000    0.000    0.000    0.000 _ufunc_config.py:435(__exit__)
+        4    0.000    0.000    0.000    0.000 {method 'sum' of 'numpy.ndarray' objects}
+        4    0.000    0.000    0.000    0.000 _methods.py:47(_sum)
+       10    0.000    0.000    0.000    0.000 {method 'append' of 'list' objects}
+        5    0.000    0.000    0.000    0.000 {method 'copy' of 'numpy.ndarray' objects}
+        6    0.000    0.000    0.000    0.000 {built-in method builtins.next}
+       28    0.000    0.000    0.000    0.000 {method 'items' of 'dict' objects}
+        6    0.000    0.000    0.000    0.000 _ufunc_config.py:132(geterr)
+        1    0.000    0.000    0.000    0.000 saddle_solver.py:69(_validate_sig2_nonneg)
+        3    0.000    0.000    0.000    0.000 contextlib.py:130(__enter__)
+        6    0.000    0.000    0.000    0.000 _ufunc_config.py:452(_no_nep50_warning)
+        3    0.000    0.000    0.000    0.000 contextlib.py:139(__exit__)
+        1    0.000    0.000    0.000    0.000 expectations.py:17(_validate_grids)
+        3    0.000    0.000    0.000    0.000 contextlib.py:279(helper)
+
+
+   Ordered by: cumulative time
+   List reduced from 81 to 20 due to restriction <20>
+
+Function                                                 was called by...
+                                                             ncalls  tottime  cumtime
+run_tiny_grid_smoketest.py:81(_run_vfi)                  <- 
+vfi.py:19(vfi)                                           <-       1    0.077   56.796  run_tiny_grid_smoketest.py:81(_run_vfi)
+saddle_solver.py:368(solve_saddle_single_state_fast)     <-   25000   19.040   56.717  vfi.py:19(vfi)
+expectations.py:309(EV_zeprime_preinterp)                <- 21875000   36.810   36.810  saddle_solver.py:368(solve_saddle_single_state_fast)
+interp_precompute.py:20(ze_interp_weights)               <-  875000    0.504    0.815  saddle_solver.py:368(solve_saddle_single_state_fast)
+fromnumeric.py:1332(searchsorted)                        <-  125000    0.055    0.297  interp_precompute.py:20(ze_interp_weights)
+fromnumeric.py:53(_wrapfunc)                             <-  125000    0.062    0.242  fromnumeric.py:1332(searchsorted)
+{method 'searchsorted' of 'numpy.ndarray' objects}       <-  125000    0.165    0.165  fromnumeric.py:53(_wrapfunc)
+<string>:2(__init__)                                     <-   25000    0.051    0.051  saddle_solver.py:368(solve_saddle_single_state_fast)
+{built-in method builtins.getattr}                       <-       3    0.000    0.000  contextlib.py:102(__init__)
+                                                             125000    0.015    0.015  fromnumeric.py:53(_wrapfunc)
+fromnumeric.py:1328(_searchsorted_dispatcher)            <-  125000    0.014    0.014  interp_precompute.py:20(ze_interp_weights)
+fromnumeric.py:2692(max)                                 <-      10    0.000    0.001  vfi.py:19(vfi)
+fromnumeric.py:71(_wrapreduction)                        <-       9    0.000    0.000  fromnumeric.py:2322(any)
+                                                                  9    0.000    0.000  fromnumeric.py:2421(all)
+                                                                 10    0.000    0.001  fromnumeric.py:2692(max)
+{method 'reduce' of 'numpy.ufunc' objects}               <-       4    0.000    0.000  _methods.py:47(_sum)
+                                                                  4    0.000    0.000  _methods.py:61(_all)
+                                                                 28    0.001    0.001  fromnumeric.py:71(_wrapreduction)
+{built-in method builtins.print}                         <-      11    0.000    0.000  vfi.py:19(vfi)
+numeric.py:67(zeros_like)                                <-      10    0.000    0.000  vfi.py:19(vfi)
+saddle_solver.py:304(build_precomputed)                  <-       1    0.000    0.000  vfi.py:19(vfi)
+saddle_solver.py:47(_assert_control_grid_matches_state)  <-       3    0.000    0.000  saddle_solver.py:304(build_precomputed)
+numeric.py:2170(allclose)                                <-       3    0.000    0.000  saddle_solver.py:47(_assert_control_grid_matches_state)
+numeric.py:2249(isclose)                                 <-       3    0.000    0.000  numeric.py:2170(allclose)
+
+

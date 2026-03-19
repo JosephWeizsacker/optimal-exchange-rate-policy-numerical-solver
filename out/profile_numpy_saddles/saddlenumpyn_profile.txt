@@ -1,0 +1,67 @@
+         411012 function calls in 0.462 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.462    0.462 profile_numpy_saddles.py:147(run_opt)
+        1    0.004    0.004    0.462    0.462 profile_numpy_saddles.py:42(_run_solver)
+     1500    0.228    0.000    0.458    0.000 saddlenumpyn.py:58(solve_saddle_single_state_numpy)
+    22500    0.113    0.000    0.183    0.000 expectationsn.py:51(ev_zeprimetable_weights)
+    22500    0.013    0.000    0.063    0.000 fromnumeric.py:2304(sum)
+    22500    0.016    0.000    0.048    0.000 fromnumeric.py:66(_wrapreduction)
+    22500    0.011    0.000    0.028    0.000 fromnumeric.py:1221(argmax)
+    22500    0.024    0.000    0.024    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+    22500    0.007    0.000    0.018    0.000 fromnumeric.py:48(_wrapfunc)
+    22500    0.010    0.000    0.010    0.000 precomputeinterpn.py:43(lookup)
+    22500    0.009    0.000    0.009    0.000 {method 'argmax' of 'numpy.ndarray' objects}
+    22500    0.008    0.000    0.008    0.000 fromnumeric.py:67(<dictcomp>)
+    54000    0.006    0.000    0.006    0.000 {built-in method numpy.asarray}
+     6000    0.002    0.000    0.002    0.000 saddlenumpyn.py:34(_as_1d)
+    22500    0.002    0.000    0.002    0.000 {built-in method builtins.isinstance}
+    22500    0.002    0.000    0.002    0.000 fromnumeric.py:1217(_argmax_dispatcher)
+    22500    0.002    0.000    0.002    0.000 {built-in method builtins.getattr}
+    22500    0.002    0.000    0.002    0.000 fromnumeric.py:2299(_sum_dispatcher)
+     1500    0.002    0.000    0.002    0.000 <string>:2(__init__)
+    22500    0.002    0.000    0.002    0.000 multiarray.py:1040(unravel_index)
+    22500    0.001    0.000    0.001    0.000 {method 'items' of 'dict' objects}
+     1500    0.001    0.000    0.001    0.000 saddlenumpyn.py:43(_validate_v_shape)
+     1500    0.000    0.000    0.000    0.000 shocksn.py:27(shock_to_joint)
+     6000    0.000    0.000    0.000    0.000 {method 'get' of 'dict' objects}
+     1500    0.000    0.000    0.000    0.000 {method 'reshape' of 'numpy.ndarray' objects}
+        1    0.000    0.000    0.000    0.000 numeric.py:97(zeros_like)
+        5    0.000    0.000    0.000    0.000 {built-in method numpy.zeros}
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        1    0.000    0.000    0.000    0.000 multiarray.py:1085(copyto)
+        1    0.000    0.000    0.000    0.000 multiarray.py:115(empty_like)
+        1    0.000    0.000    0.000    0.000 numeric.py:91(_zeros_like_dispatcher)
+
+
+   Ordered by: cumulative time
+   List reduced from 31 to 20 due to restriction <20>
+
+Function                                             was called by...
+                                                         ncalls  tottime  cumtime
+profile_numpy_saddles.py:147(run_opt)                <- 
+profile_numpy_saddles.py:42(_run_solver)             <-       1    0.004    0.462  profile_numpy_saddles.py:147(run_opt)
+saddlenumpyn.py:58(solve_saddle_single_state_numpy)  <-    1500    0.228    0.458  profile_numpy_saddles.py:42(_run_solver)
+expectationsn.py:51(ev_zeprimetable_weights)         <-   22500    0.113    0.183  saddlenumpyn.py:58(solve_saddle_single_state_numpy)
+fromnumeric.py:2304(sum)                             <-   22500    0.013    0.063  expectationsn.py:51(ev_zeprimetable_weights)
+fromnumeric.py:66(_wrapreduction)                    <-   22500    0.016    0.048  fromnumeric.py:2304(sum)
+fromnumeric.py:1221(argmax)                          <-   22500    0.011    0.028  saddlenumpyn.py:58(solve_saddle_single_state_numpy)
+{method 'reduce' of 'numpy.ufunc' objects}           <-   22500    0.024    0.024  fromnumeric.py:66(_wrapreduction)
+fromnumeric.py:48(_wrapfunc)                         <-   22500    0.007    0.018  fromnumeric.py:1221(argmax)
+precomputeinterpn.py:43(lookup)                      <-   22500    0.010    0.010  saddlenumpyn.py:58(solve_saddle_single_state_numpy)
+{method 'argmax' of 'numpy.ndarray' objects}         <-   22500    0.009    0.009  fromnumeric.py:48(_wrapfunc)
+fromnumeric.py:67(<dictcomp>)                        <-   22500    0.008    0.008  fromnumeric.py:66(_wrapreduction)
+{built-in method numpy.asarray}                      <-   45000    0.005    0.005  expectationsn.py:51(ev_zeprimetable_weights)
+                                                           6000    0.001    0.001  saddlenumpyn.py:34(_as_1d)
+                                                           3000    0.000    0.000  saddlenumpyn.py:58(solve_saddle_single_state_numpy)
+saddlenumpyn.py:34(_as_1d)                           <-    6000    0.002    0.002  saddlenumpyn.py:58(solve_saddle_single_state_numpy)
+{built-in method builtins.isinstance}                <-   22500    0.002    0.002  fromnumeric.py:2304(sum)
+fromnumeric.py:1217(_argmax_dispatcher)              <-   22500    0.002    0.002  saddlenumpyn.py:58(solve_saddle_single_state_numpy)
+{built-in method builtins.getattr}                   <-   22500    0.002    0.002  fromnumeric.py:48(_wrapfunc)
+fromnumeric.py:2299(_sum_dispatcher)                 <-   22500    0.002    0.002  expectationsn.py:51(ev_zeprimetable_weights)
+<string>:2(__init__)                                 <-    1500    0.002    0.002  saddlenumpyn.py:58(solve_saddle_single_state_numpy)
+multiarray.py:1040(unravel_index)                    <-   22500    0.002    0.002  saddlenumpyn.py:58(solve_saddle_single_state_numpy)
+
+
